@@ -1,0 +1,30 @@
+{
+  "phase": "2",
+  "environment": {
+    "colab": true
+  },
+  "attention": {
+    "naive_ms": 444.716,
+    "vectorized_ms": 11.037,
+    "speedup": 40.29
+  },
+  "threads": {
+    "1": 2287.619,
+    "2": 2321.196,
+    "4": 2886.385,
+    "8": 2208.501
+  },
+  "devices": {
+    "cpu_ms": 441216.0,
+    "gpu_ms": 14091.3
+  },
+  "training": {
+    "steps": 2000,
+    "final_loss": 1.4889,
+    "param_count": 4935680
+  },
+  "sample": "\nIf with thee, in thy mate mount which end is the\nBy thou once, thou show's a suppare on off;\nIn do dekep them, an sweet me two at and bain,\nHad exiled to thou call not to ouch and furse,\nI will thou s",
+  "model": {
+    "gcs_url": "https://storage.googleapis.com/project-4f78b94c-e143-4e46-9f6-eurecomgpt/model.safetensors"
+  }
+}
