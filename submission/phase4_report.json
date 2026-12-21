@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-811343710008.us-central1.run.app",
+  "ui_url": "https://storage.googleapis.com/project-4f78b94c-e143-4e46-9f6-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-a8166b",
+    "chat_replies": 3,
+    "instance": "35938840",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " gaces thou thou man and krown,\nAnd out should patience on an boot what,\nbooty, ",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "a4d7ca6e",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
